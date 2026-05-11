@@ -211,12 +211,12 @@
 <body>
 <div class="dashboard">
     <div class="header">
-        <h1>🌀 Difusión generativa · visualización del entrenamiento</h1>
+        <h1> Difusión generativa · visualización del entrenamiento</h1>
         <div class="sub">Proceso forward, evolución de la pérdida y muestreo backward</div>
         <div class="badge-container">
-            <div class="badge">📈 añadiendo ruido</div>
-            <div class="badge">📉 descenso del MSE</div>
-            <div class="badge">✨ generación paso a paso</div>
+            <div class="badge"> añadiendo ruido</div>
+            <div class="badge"> descenso del MSE</div>
+            <div class="badge"> generación paso a paso</div>
         </div>
     </div>
 
@@ -231,7 +231,7 @@
             </div>
             <div class="card-content">
                 <div class="card-title">
-                    <span>➕➡️🌀</span> Forward · adición de ruido
+                    <span></span> Forward · adición de ruido
                 </div>
                 <div class="card-sub">PROCESO DIRECTO (q(xₜ|xₜ₋₁))</div>
                 <div class="description">
@@ -240,7 +240,7 @@
                     El gráfico animado muestra cómo la densidad se ensancha y se desplaza hacia una prior simple.
                 </div>
                 <div class="insight">
-                    📐 Eje X: valor de la variable · Eje Y: densidad · La curva se aplana y se vuelve ruido.
+                     Eje X: valor de la variable · Eje Y: densidad · La curva se aplana y se vuelve ruido.
                 </div>
             </div>
         </div>
@@ -255,17 +255,17 @@
             </div>
             <div class="card-content">
                 <div class="card-title">
-                    <span>📉🧠⚡</span> Entrenamiento · pérdida y distribución
+                    <span></span> Entrenamiento · pérdida y distribución
                 </div>
-                <div class="card-sub">EVOLUCIÓN DURANTE LAS ÉPOCAS (MSE)</div>
+                <div class="card-sub">EVOLUCIÓN DURANTE LAS ÉPOCAS</div>
                 <div class="description">
                     El proceso de aprendizaje del modelo inverso. A medida que avanzan las épocas,
-                    la pérdida (MSE) disminuye — en la animación se observa la distribución generada
+                    la pérdida disminuye. En la animación se observa la distribución generada
                     aproximándose cada vez más a la real. La primera época muestra pérdida ~0.8535
                     y conforme el modelo aprende las transiciones backward, el error se reduce.
                 </div>
                 <div class="insight">
-                    📊 Gráfico superior: pérdida vs época · Inferior: distribución generada (verde/azul)
+                    Gráfico superior: pérdida vs época · Inferior: distribución generada (verde/azul)
                     vs distribución real. El ajuste progresivo indica convergencia.
                 </div>
             </div>
@@ -281,7 +281,7 @@
             </div>
             <div class="card-content">
                 <div class="card-title">
-                    <span>🔄✨🎨</span> Backward · generación (denoising)
+                    <span></span> Backward · generación (denoising)
                 </div>
                 <div class="card-sub">MUESTREO REVERSO — de ruido a datos reales</div>
                 <div class="description">
@@ -291,7 +291,7 @@
                     hasta la forma final. La leyenda "Real" indica la distribución objetivo.
                 </div>
                 <div class="insight">
-                    🧩 El proceso backward aprende a revertir la cadena de Markov del forward.
+                    El proceso backward aprende a revertir la cadena de Markov del forward.
                     Cada iteración afina los detalles hasta generar muestras coherentes.
                 </div>
             </div>
@@ -299,11 +299,8 @@
     </div>
 
     <div class="footer-note">
-        ⚙️ Visualización de animaciones generadas durante el entrenamiento de un modelo difusivo.
-        Los archivos <strong>animacion_forward.gif</strong>, <strong>entrenamiento_difusion.gif</strong> 
-        y <strong>proceso_backward.gif</strong> deben estar en la misma carpeta que este archivo HTML.
         <br><br>
-        <span style="opacity:0.7;">📌 Explicación técnica: el forward añade ruido (distribución gaussiana), 
+        <span style="opacity:0.7;">Explicación técnica: el forward añade ruido (distribución gaussiana), 
         el entrenamiento reduce el error de reconstrucción y el backward muestra la síntesis.</span>
     </div>
 </div>
